@@ -27,6 +27,7 @@ Persian Resources:
 * http://www.time.ir/
 
 ### Application:
+* [FarsiBazi](https://farsibazi.com/) - Free Farsi (Persian) flashcards with tap-to-hear audio, a daily word game, and a Finglish translator, for people who speak Farsi at home but can't read it yet. No sign up required.
 * http://www.behnevis.com/en/index.html (Pinglish or finglish (persian written in english letters) to persian)
 * [Learn Farsi: Real Persian](https://learn-persian.pages.dev/?utm_source=persian_learning_resources&utm_medium=organic&utm_campaign=github_resource_list) - Spoken-first Persian lessons for beginners and heritage learners, with romanisation, Persian script, audio, quizzes, handwriting practice, and cultural notes.
 * [Finglish](https://learnfinglish.com/) - Spoken Persian lessons in English letters, with audio on every word and a speech check; Module 1 is free with no signup.
